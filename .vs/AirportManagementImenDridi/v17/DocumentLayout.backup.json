@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagementImenDridi (2)\\AirportManagementImenDridi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050B0147-97CC-4254-AD44-00AD058EBAE8}|AM.Infrastucture\\AM.Infrastucture.csproj|c:\\users\\chams\\onedrive\\documents\\airportmanagementimendridi (2)\\airportmanagementimendridi\\am.infrastucture\\amcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050B0147-97CC-4254-AD44-00AD058EBAE8}|AM.Infrastucture\\AM.Infrastucture.csproj|solutionrelative:am.infrastucture\\amcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|c:\\users\\chams\\onedrive\\documents\\airportmanagementimendridi (2)\\airportmanagementimendridi\\class1\\domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|solutionrelative:class1\\domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagementImenDridi (2)\\AirportManagementImenDridi\\Class1\\Domain\\Passenger.cs",
+              "RelativeDocumentMoniker": "Class1\\Domain\\Passenger.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagementImenDridi (2)\\AirportManagementImenDridi\\Class1\\Domain\\Passenger.cs",
+              "RelativeToolTip": "Class1\\Domain\\Passenger.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:09:15.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AMContext.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagementImenDridi (2)\\AirportManagementImenDridi\\AM.Infrastucture\\AMContext.cs",
+              "RelativeDocumentMoniker": "AM.Infrastucture\\AMContext.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagementImenDridi (2)\\AirportManagementImenDridi\\AM.Infrastucture\\AMContext.cs*",
+              "RelativeToolTip": "AM.Infrastucture\\AMContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:59:08.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfoInputs.cache
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfo.cs
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.CoreCompileInputs.cache
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.deps.json
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.dll
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.dll
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\refint\AM.applicationCore.dll
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\ref\AM.applicationCore.dll
+C:\Users\D_EMM\source\repos\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.AssemblyReference.cache
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.deps.json
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\bin\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.AssemblyReference.cache
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfoInputs.cache
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfo.cs
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.CoreCompileInputs.cache
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\refint\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\ref\AM.applicationCore.dll
