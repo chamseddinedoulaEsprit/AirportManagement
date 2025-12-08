@@ -47,16 +47,16 @@ namespace AM.Infrastucture.Migrations
                     b.Property<DateTime>("FlightDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("MyPlaneplaneId")
+                    b.Property<int>("PlaneId")
                         .HasColumnType("int");
 
-                    b.Property<string>("airlineLogo")
+                    b.Property<string>("airlin")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("FlightId");
 
-                    b.HasIndex("MyPlaneplaneId");
+                    b.HasIndex("PlaneId");
 
                     b.ToTable("Flights");
                 });
@@ -83,7 +83,8 @@ namespace AM.Infrastucture.Migrations
 
                     b.Property<string>("FirstName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(25)
+                        .HasColumnType("nvarchar(25)");
 
                     b.Property<int?>("FlightId")
                         .HasColumnType("int");
@@ -94,7 +95,8 @@ namespace AM.Infrastucture.Migrations
 
                     b.Property<string>("PassportNumber")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(7)
+                        .HasColumnType("nvarchar(7)");
 
                     b.Property<string>("TelNumber")
                         .IsRequired()
@@ -169,7 +171,7 @@ namespace AM.Infrastucture.Migrations
                 {
                     b.HasOne("AM.applicationCore.Domain.Plane", "MyPlane")
                         .WithMany("Flights")
-                        .HasForeignKey("MyPlaneplaneId")
+                        .HasForeignKey("PlaneId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

@@ -32,3 +32,21 @@ C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManageme
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.pdb
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.genruntimeconfig.cache
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\AM.Infrastucture\obj\Debug\net8.0\ref\AM.Infrastucture.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.Infrastucture.deps.json
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.Infrastucture.runtimeconfig.json
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.Infrastucture.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.Infrastucture.pdb
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\bin\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.csproj.AssemblyReference.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.AssemblyInfoInputs.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.AssemblyInfo.cs
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.csproj.CoreCompileInputs.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.sourcelink.json
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infra.AD9033EE.Up2Date
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\refint\AM.Infrastucture.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.pdb
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\AM.Infrastucture.genruntimeconfig.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\AM.Infrastucture\obj\Debug\net8.0\ref\AM.Infrastucture.dll

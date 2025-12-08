@@ -22,3 +22,16 @@ C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManageme
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\refint\AM.applicationCore.dll
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\AM.applicationCore.pdb
 C:\Users\chams\OneDrive\Documents\AirportManagementImenDridi (2)\AirportManagementImenDridi\Class1\obj\Debug\net8.0\ref\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\bin\Debug\net8.0\AM.applicationCore.deps.json
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\bin\Debug\net8.0\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\bin\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.AssemblyReference.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfoInputs.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.AssemblyInfo.cs
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.csproj.CoreCompileInputs.cache
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.sourcelink.json
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\refint\AM.applicationCore.dll
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\AM.applicationCore.pdb
+C:\Users\chams\OneDrive\Bureau\projetPIDEV\AirportManagement\Class1\obj\Debug\net8.0\ref\AM.applicationCore.dll

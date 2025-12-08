@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "M4d8RxNrWNA=",
+  "dgSpecHash": "5U6H1RLuWtg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
+  "projectFilePath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\chams\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\chams\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

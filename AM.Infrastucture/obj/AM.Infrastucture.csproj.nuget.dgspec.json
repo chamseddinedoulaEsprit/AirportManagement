@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj": {}
+    "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj": {}
   },
   "projects": {
-    "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj": {
+    "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
+        "projectUniqueName": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
         "projectName": "AM.Infrastucture",
-        "projectPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
+        "projectPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\AM.Infrastucture.csproj",
         "packagesPath": "C:\\Users\\chams\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\AM.Infrastucture\\obj\\",
+        "outputPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,8 +32,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj": {
-                "projectPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj"
+              "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj": {
+                "projectPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj"
               }
             }
           }
@@ -89,14 +89,14 @@
         }
       }
     },
-    "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj": {
+    "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj",
+        "projectUniqueName": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj",
         "projectName": "AM.applicationCore",
-        "projectPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj",
+        "projectPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj",
         "packagesPath": "C:\\Users\\chams\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\obj\\",
+        "outputPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

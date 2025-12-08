@@ -21,7 +21,7 @@ namespace AM.applicationCore.Domain
 
         public string LastName { get; set; }
 
-        [StringLength(7, ErrorMessage = "Le numéro de passeport doit contenir exactement 7 caractères.")]
+        [StringLength(7)]
         public string PassportNumber { get; set; }
 
         [RegularExpression(@"^\d{8}$", ErrorMessage = "Le numéro de téléphone doit contenir exactement 8 chiffres.")]

@@ -12,7 +12,7 @@ namespace AM.applicationCore.Domain
 
     public class Plane
     {
-        [Range(1, int.MaxValue, ErrorMessage = "La capacité doit être un entier positif.")]
+        [Range(0, int.MaxValue, ErrorMessage = "La capacité doit être un entier positif.")]
         public int Capacity { get; set; }
 
         [DataType(DataType.Date)]

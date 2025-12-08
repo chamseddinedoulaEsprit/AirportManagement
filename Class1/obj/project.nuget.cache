@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wx/okXxN1Q0=",
+  "dgSpecHash": "nU5TN0ZfLC8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\Class1\\AM.applicationCore.csproj",
+  "projectFilePath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\AM.applicationCore.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\chams\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.11\\microsoft.entityframeworkcore.9.0.11.nupkg.sha512",
     "C:\\Users\\chams\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\9.0.11\\microsoft.entityframeworkcore.abstractions.9.0.11.nupkg.sha512",

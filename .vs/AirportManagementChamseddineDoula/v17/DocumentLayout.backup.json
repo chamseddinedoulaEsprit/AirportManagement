@@ -1,12 +1,88 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\chams\\OneDrive\\Documents\\AirportManagement\\AirportManagement\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050B0147-97CC-4254-AD44-00AD058EBAE8}|AM.Infrastucture\\AM.Infrastucture.csproj|c:\\users\\chams\\onedrive\\bureau\\projetpidev\\airportmanagement\\am.infrastucture\\migrations\\20251202151205_ajoutannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050B0147-97CC-4254-AD44-00AD058EBAE8}|AM.Infrastucture\\AM.Infrastucture.csproj|solutionrelative:am.infrastucture\\migrations\\20251202151205_ajoutannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|c:\\users\\chams\\onedrive\\bureau\\projetpidev\\airportmanagement\\class1\\domain\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|solutionrelative:class1\\domain\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|c:\\users\\chams\\onedrive\\bureau\\projetpidev\\airportmanagement\\class1\\domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|solutionrelative:class1\\domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|c:\\users\\chams\\onedrive\\bureau\\projetpidev\\airportmanagement\\class1\\domain\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA6F1976-A719-4880-AC18-DCB6E35EC879}|Class1\\AM.applicationCore.csproj|solutionrelative:class1\\domain\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251202151205_ajoutAnnotations.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\Migrations\\20251202151205_ajoutAnnotations.cs",
+              "RelativeDocumentMoniker": "AM.Infrastucture\\Migrations\\20251202151205_ajoutAnnotations.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\AM.Infrastucture\\Migrations\\20251202151205_ajoutAnnotations.cs",
+              "RelativeToolTip": "AM.Infrastucture\\Migrations\\20251202151205_ajoutAnnotations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:12:05.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Plane.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Plane.cs",
+              "RelativeDocumentMoniker": "Class1\\Domain\\Plane.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Plane.cs",
+              "RelativeToolTip": "Class1\\Domain\\Plane.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:03:04.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Passenger.cs",
+              "RelativeDocumentMoniker": "Class1\\Domain\\Passenger.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Passenger.cs",
+              "RelativeToolTip": "Class1\\Domain\\Passenger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:57:35.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Flight.cs",
+              "RelativeDocumentMoniker": "Class1\\Domain\\Flight.cs",
+              "ToolTip": "C:\\Users\\chams\\OneDrive\\Bureau\\projetPIDEV\\AirportManagement\\Class1\\Domain\\Flight.cs",
+              "RelativeToolTip": "Class1\\Domain\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:45:33.145Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
